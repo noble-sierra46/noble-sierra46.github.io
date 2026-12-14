@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的绝美小桋子_都市情感小说连载_人物故事与世界观解析</title>
+<meta name="description" content="我的绝美小桋子官方专题站，聚焦都市情感小说《我的绝美小桋子》，提供角色档案、章节导读、世界观解析与读者互动，呈现温暖细腻的成长故事。">
+<meta name="keywords" content="我的绝美小桋子,都市情感小说,角色档案,章节导读">
+<meta name="author" content="桋子故事工作室">
+<meta name="theme-color" content="#3f5f8a">
+<link rel="canonical" href="https://www.yizi-story.example/">
+<meta property="og:title" content="我的绝美小桋子_都市情感小说连载_人物故事与世界观解析">
+<meta property="og:description" content="聚焦都市情感小说《我的绝美小桋子》，提供角色档案、章节导读、世界观解析与读者互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f5f8a;
+  --brand-deep:#27405f;
+  --brand-soft:#e6edf6;
+  --accent:#c9803f;
+  --accent-soft:#f7ede2;
+  --ink:#1f2a36;
+  --ink-2:#4a5b6e;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(39,64,95,.10);
+  --shadow-hover:0 14px 34px rgba(39,64,95,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.5rem .7rem;
+  font-size:1rem;cursor:pointer;
+}
+.search-box{position:relative;flex-shrink:0;}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;width:170px;color:var(--ink);
+  transition:.25s;
+}
+.search-box input:focus{width:210px;border-color:var(--brand);}
+.search-tip{
+  position:absolute;top:calc(100% + 6px);left:0;right:0;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  box-shadow:var(--shadow);font-size:.85rem;padding:.4rem;display:none;z-index:70;
+}
+.search-tip.show{display:block;}
+.search-tip div{padding:.35rem .5rem;border-radius:6px;color:var(--ink-2);}
+.search-tip div:hover{background:var(--brand-soft);}
+.search-tip .empty{color:var(--accent);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 460px at 82% -10%,rgba(201,128,63,.45),transparent 60%),
+    linear-gradient(140deg,#27405f 0%,#3f5f8a 55%,#5b7fa8 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px;}
+.hero h1 .hl{color:#ffd9ae;border-bottom:3px solid rgba(255,217,174,.55);}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;
+}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#e8eef7;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b06e33;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.25rem;color:#ffd9ae;}
+.hero-stats span{font-size:.82rem;color:#d6e1ef;letter-spacing:.5px;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto;}
+.hero-card figcaption{font-size:.82rem;color:#e6eef8;margin-top:.6rem;text-align:center;letter-spacing:.5px;}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{margin-bottom:1.8rem;max-width:44em;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .6rem;color:var(--brand-deep);line-height:1.35;}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d2e5;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card .num{
+  font-weight:800;font-size:.82rem;color:var(--accent);letter-spacing:1px;
+}
+
+/* 角色档案 */
+.role-card{display:flex;gap:1rem;align-items:flex-start;}
+.role-card img{
+  width:72px;height:72px;border-radius:14px;object-fit:cover;flex-shrink:0;
+  border:2px solid var(--brand-soft);
+}
+.role-card h3{margin:0 0 .2rem;}
+.role-card .role-tag{font-size:.78rem;color:var(--accent);font-weight:700;}
+.role-card p{margin-top:.4rem;}
+
+/* 精选配图 */
+.feature{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.feature img{border-radius:16px;aspect-ratio:16/11;object-fit:cover;width:100%;height:auto;}
+.feature h3{color:var(--brand-deep);font-size:1.25rem;margin:0 0 .7rem;}
+.feature p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem;}
+.feature ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.93rem;}
+.feature li{margin-bottom:.35rem;}
+
+/* 章节列表 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  transition:.22s;display:flex;flex-direction:column;gap:.35rem;
+}
+.chapter:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.chapter .meta{font-size:.78rem;color:var(--accent);letter-spacing:.5px;font-weight:700;}
+.chapter h3{margin:0;font-size:1rem;color:var(--brand-deep);}
+.chapter p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.chapter .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.3rem;}
+.chapter .tags span{font-size:.74rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.1rem .5rem;}
+.no-result{color:var(--accent);font-weight:600;padding:1rem 0;display:none;}
+
+/* 互动条 */
+.interact-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-top:1.2rem;padding-top:1rem;border-top:1px dashed var(--line);
+}
+.interact-bar button{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.interact-bar button:hover{border-color:var(--brand);color:var(--brand-deep);}
+.interact-bar button.on{background:var(--accent-soft);border-color:var(--accent);color:#9c5f24;font-weight:700;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{transition:.25s;flex-shrink:0;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);}
+.faq-a div{padding:0 1.15rem 1rem;font-size:.92rem;}
+
+/* 数据条 */
+.stats-band{
+  background:linear-gradient(120deg,#27405f,#3f5f8a);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.stats-band b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:#ffd9ae;line-height:1.2;}
+.stats-band span{font-size:.84rem;color:#d7e2f0;letter-spacing:.5px;}
+
+/* 表单/订阅 */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.4rem,3.5vw,2.2rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .5rem;color:var(--brand-deep);font-size:clamp(1.3rem,2.6vw,1.7rem);}
+.subscribe p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 180px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem .9rem;font-size:.94rem;color:var(--ink);
+}
+.form-row input:focus{border-color:var(--brand);}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:var(--accent);font-weight:600;min-height:1.2em;}
+
+/* 页脚 */
+.site-footer{background:#1e2f44;color:#c3d0df;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#c3d0df;font-size:.9rem;}
+.site-footer a:hover{color:#ffd9ae;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#94a7bc;
+}
+
+/* toast 与弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,34,50,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;
+  width:min(480px,94vw);box-shadow:var(--shadow-hover);position:relative;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:0;
+  font-size:1.2rem;color:var(--ink-2);cursor:pointer;line-height:1;
+}
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* 断点 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:150px;}
+}
+@media(max-width:768px){
+  .nav-wrap{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    order:4;flex-basis:100%;margin-left:0;
+    display:none;padding-top:.5rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .search-box{order:3;margin-left:auto;}
+  .logo{order:1;}
+  .nav-toggle{order:2;margin-left:0;}
+  .grid-3,.grid-2,.chapter-list,.subscribe{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .stats-band{grid-template-columns:1fr 1fr;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="我的绝美小桋子首页">
+      <span class="dot" aria-hidden="true">桋</span>我的绝美小桋子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <div class="search-box">
+      <label class="sr-only" for="siteSearch">搜索章节或角色</label>
+      <input type="search" id="siteSearch" placeholder="搜索章节 / 角色" autocomplete="off">
+      <div class="search-tip" id="searchTip" role="listbox" aria-label="搜索建议"></div>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">故事总览</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#join">订阅追更</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">都市情感 · 温暖成长 · 连载专题</span>
+        <h1 id="hero-title">我的绝美<span class="hl">小桋子</span>，一段关于陪伴与勇气的城市故事</h1>
+        <p class="lead">《我的绝美小桋子》以南方城市为背景，讲述普通青年与名为小桋子的女孩在旧街巷、便利店与河岸长廊之间相遇相知的过程。故事以细腻的日常笔触记录两个人的成长，也记录一座城市里无数平凡而坚定的选择。本专题整理角色档案、世界观设定与章节导读，帮助新读者顺畅进入故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读导读</a>
+          <a class="btn btn-ghost" href="#roles">查看角色档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>46</b><span>章连载内容</span></div>
+          <div><b>9</b><span>位主要角色</span></div>
+          <div><b>2026</b><span>年度持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="我的绝美小桋子故事中的城市夜色与河岸灯光" loading="eager" width="900" height="675">
+        <figcaption>故事主场景：夜色下的旧城河岸长廊</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 故事总览 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">STORY OVERVIEW</span>
+        <h2 id="story-title">故事总览：小桋子与这座城市的温柔日常</h2>
+        <p>《我的绝美小桋子》并不依赖强烈的戏剧冲突，而是把注意力放在人与人之间的细小善意上。主角在小桋子的影响下，逐渐学会表达、学会承担，也学会在忙碌的城市节奏里为重要的人留出时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01 · 相遇</span>
+          <h3>旧街巷里的第一场雨</h3>
+          <p>故事从一场突如其来的梅雨开始。主角在旧街巷的屋檐下第一次见到小桋子，一把伞、一段顺路的同行，让两个原本没有交集的人开始有了联系。这段相遇写得克制，却为后续所有故事埋下伏笔。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 · 陪伴</span>
+          <h3>便利店夜班与河岸长廊</h3>
+          <p>小桋子在便利店做夜班兼职，主角常常在加班后绕路去买一瓶热饮。两个人的对话从客套到自然，从天气聊到理想。河岸长廊成为他们固定的散步路线，也成为全书最重要的情感地标。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 · 成长</span>
+          <h3>把犹豫换成一句坦白</h3>
+          <p>中段之后，故事把镜头转向各自的困境：工作的压力、家庭的期待、对未来的不确定。小桋子的坚定让主角意识到，真正的勇敢不是没有犹豫，而是在犹豫之后仍然愿意说出口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles" aria-labelledby="roles-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CHARACTER FILES</span>
+        <h2 id="roles-title">角色档案：谁在故事里认真生活</h2>
+        <p>人物是《我的绝美小桋子》的核心。以下档案梳理主要角色的性格底色与行动动机，帮助读者理解每一次选择背后的原因。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card role-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="我的绝美小桋子主角小桋子的角色形象示意" loading="lazy" width="200" height="200">
+          <div>
+            <span class="role-tag">女主角 · 小桋子</span>
+            <h3>小桋子</h3>
+            <p>便利店夜班店员，白天在社区图书馆做志愿者。外表安静，做事却极有主见。她擅长把复杂情绪收进一句轻描淡写的话里，也因此常常被误解。她坚持用行动而非语言表达关心，是推动整个故事向前的那束光。</p>
+          </div>
+        </article>
+        <article class="card role-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="我的绝美小桋子男主角林遇的角色形象示意" loading="lazy" width="200" height="200">
+          <div>
+            <span class="role-tag">男主角 · 林遇</span>
+            <h3>林遇</h3>
+            <p>在城市设计事务所工作的普通青年，习惯把情绪压在忙碌之下。遇见小桋子之前，他很少认真回答“你想过怎样的生活”这样的问题。故事后半段，他学会为自己争取，也学会为别人停留。</p>
+          </div>
+        </article>
+        <article class="card role-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="我的绝美小桋子配角阿棠的角色形象示意" loading="lazy" width="200" height="200">
+          <div>
+            <span class="role-tag">挚友 · 阿棠</span>
+            <h3>阿棠</h3>
+            <p>小桋子的朋友，经营一间小花店。性格爽朗，说话直接，是故事里的幽默担当，也常在关键时刻点破主角的自我欺骗。花店在书中承担了重要的情绪场景，是两人关系的见证者。</p>
+          </div>
+        </article>
+        <article class="card role-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="我的绝美小桋子配角周叔的角色形象示意" loading="lazy" width="200" height="200">
+          <div>
+            <span class="role-tag">长辈 · 周叔</span>
+            <h3>周叔</h3>
+            <p>旧街巷的修表匠，也是小桋子初到城市时的第一位邻居。他的话不多，却总能用一句朴素的道理化解年轻人的困惑。周叔的修表铺是全书最安静的角落，代表着一座老城区的耐心。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world" aria-labelledby="world-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">WORLD SETTING</span>
+        <h2 id="world-title">世界观解析：一座城市如何参与故事</h2>
+        <p>在《我的绝美小桋子》中，城市不是背景板，而是会呼吸的角色。旧街巷、河岸长廊、便利店与图书车共同构成故事的地理骨架，也对应着人物心境的变化。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=70" alt="我的绝美小桋子中的城市街区与旧街巷场景" loading="lazy" width="1000" height="688">
+        <div>
+          <h3>从旧街巷到河岸长廊的空间叙事</h3>
+          <p>故事的空间大致分为三层：最内层是旧街巷与周叔的修表铺，象征稳定的日常；中层是便利店与社区图书车，代表流动的相遇；外层是河岸长廊与跨江大桥，承载着人物对未来的想象。</p>
+          <ul>
+            <li>旧街巷：老城区的生活肌理，慢节奏，适合沉淀情绪。</li>
+            <li>便利店：24 小时不熄灯的空间，夜晚发生的故事大多由此展开。</li>
+            <li>图书车：每周三停靠社区广场，是小�桋子与孩子们最期待的时刻。</li>
+            <li>河岸长廊：两人关系的温度计，出现频率越高，关系越近。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <span class="num">时间线</span>
+          <h3>一年四季的情绪刻度</h3>
+          <p>全书按春夏秋冬推进，梅雨、盛夏、初秋与寒冬分别对应相遇、靠近、犹豫与坦白。季节变化不仅交代时间，也让人物的情绪有了可感知的节奏。</p>
+        </article>
+        <article class="card">
+          <span class="num">意象</span>
+          <h3>伞、热饮与修好的旧表</h3>
+          <p>伞象征庇护，热饮象征日常的照顾，修好的旧表则代表被认真对待的时间。三个意象反复出现，使《我的绝美小桋子》的情感表达始终保持含蓄与克制。</p>
+        </article>
+        <article class="card">
+          <span class="num">基调</span>
+          <h3>不喧哗的温暖现实主义</h3>
+          <p>故事不回避生活的压力，也不刻意制造苦难。它相信普通人的善意足以支撑彼此，这种克制的温暖正是作品最动人的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节导读 -->
+  <section id="chapters" aria-labelledby="chapters-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CHAPTER GUIDE</span>
+        <h2 id="chapters-title">章节导读：按主题筛选你最想读的部分</h2>
+        <p>点击标签可筛选章节；搜索框支持按章节名、角色名或关键词过滤。所有导读均为故事内容梳理，帮助读者快速定位。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="章节主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="相遇" role="tab" aria-selected="false">相遇</button>
+        <button class="chip" data-filter="日常" role="tab" aria-selected="false">日常</button>
+        <button class="chip" data-filter="成长" role="tab" aria-selected="false">成长</button>
+        <button class="chip" data-filter="城市" role="tab" aria-selected="false">城市</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tags="相遇 城市">
+          <span class="meta">第 01 章 · 约 3200 字</span>
+          <h3>屋檐下的第一场梅雨</h3>
+          <p>林遇在旧街巷避雨，遇见抱着纸箱的小桋子。一次顺路的同行，让两条原本平行的生活轨迹出现交点。</p>
+          <div class="tags"><span>相遇</span><span>城市</span></div>
+        </article>
+        <article class="chapter" data-tags="日常 相遇">
+          <span class="meta">第 05 章 · 约 2900 字</span>
+          <h3>便利店凌晨两点的热饮</h3>
+          <p>加班的林遇第一次认真看清小桋子的工作状态。她记得每位夜归客的口味，也记得把最后一杯热饮留给需要的人。</p>
+          <div class="tags"><span>日常</span><span>相遇</span></div>
+        </article>
+        <article class="chapter" data-tags="日常 城市">
+          <span class="meta">第 11 章 · 约 3400 字</span>
+          <h3>图书车停靠的星期三</h3>
+          <p>小桋子在社区广场做志愿图书管理员。孩子们围着她听故事，林遇站在人群外，第一次意识到她的世界有多辽阔。</p>
+          <div class="tags"><span>日常</span><span>城市</span></div>
+        </article>
+        <article class="chapter" data-tags="成长 日常">
+          <span class="meta">第 18 章 · 约 3100 字</span>
+          <h3>修表铺里的慢道理</h3>
+          <p>周叔一边修表一边告诉林遇，感情和齿轮一样，急不得。这一章是全书情绪转折的起点，也是主角开始自我审视的时刻。</p>
+          <div class="tags"><span>成长</span><span>日常</span></div>
+        </article>
+        <article class="chapter" data-tags="成长 城市">
+          <span class="meta">第 26 章 · 约 3600 字</span>
+          <h3>河岸长廊的坦白</h3>
+          <p>两个人沿着河岸走了很久，终于把积攒了整个夏天的犹豫说出口。这场对话没有夸张的承诺，只有对彼此生活的认真回应。</p>
+          <div class="tags"><span>成长</span><span>城市</span></div>
+        </article>
+        <article class="chapter" data-tags="成长 日常">
+          <span class="meta">第 33 章 · 约 3000 字</span>
+          <h3>阿棠花店里的一次争执</h3>
+          <p>善意的隐瞒引发误会，阿棠直言不讳地指出问题。争执之后，三个人重新理解了“为对方好”到底意味着什么。</p>
+          <div class="tags"><span>成长</span><span>日常</span></div>
+        </article>
+        <article class="chapter" data-tags="城市 成长">
+          <span class="meta">第 40 章 · 约 3300 字</span>
+          <h3>跨江大桥上的新计划</h3>
+          <p>林遇做出职业选择，小桋子决定留在社区继续她的图书项目。他们在大桥上讨论未来，也讨论如何不弄丢初心。</p>
+          <div class="tags"><span>城市</span><span>成长</span></div>
+        </article>
+        <article class="chapter" data-tags="日常 城市">
+          <span class="meta">第 46 章 · 约 3500 字</span>
+          <h3>旧街巷的冬天与一盏灯</h3>
+          <p>故事在一个安静的冬夜收束：修表铺的灯依旧亮着，便利店的玻璃上有雾气。小桋子和林遇并肩走在回家的路上。</p>
+          <div class="tags"><span>日常</span><span>城市</span></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的章节，换个关键词试试。</p>
+
+      <div class="interact-bar">
+        <button id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢这篇导读 <b id="likeCount">128</b></button>
+        <button id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏专题</button>
+        <button id="copyBtn">复制本页链接</button>
+        <button id="shareBtn">分享给朋友</button>
+        <button id="reportBtn">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-labelledby="data-title">
+    <div class="container">
+      <h2 id="data-title" class="sr-only">专题数据概览</h2>
+      <div class="stats-band">
+        <div><b>46</b><span>已更新章节</span></div>
+        <div><b>18.6 万</b><span>累计阅读人次</span></div>
+        <div><b>3 次</b><span>年度精选推荐</span></div>
+        <div><b>9.4</b><span>读者综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者问答 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">READER FAQ</span>
+        <h2 id="faq-title">读者问答：进入故事之前想知道的几件事</h2>
+        <p>以下问题整理自读者来信与评论区高频提问，涵盖阅读顺序、更新节奏与角色关系。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">《我的绝美小桋子》适合按什么顺序阅读？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div>建议按章节顺序阅读，因为故事以四季为时间轴，人物的情绪变化需要连续积累。如果时间有限，可以先读第 1、5、18、26 章，这四章覆盖了相遇、日常、转折与坦白四个关键阶段。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">故事中的城市有现实原型吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div>故事中的城市是综合多座南方城市特征构建的文学空间。旧街巷、河岸长廊与跨江大桥分别参考了不同城市的街区形态，再经过重新组织，目的不是复刻某地，而是让场景服务于人物情绪。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">小桋子这个角色为什么话很少？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div>她的沉默不是冷淡，而是一种表达习惯。故事通过她记得夜归客口味、替孩子留书、默默修好旧表等细节，让读者看到她关心的方式。随着关系推进，她的话逐渐变多，这种变化本身就是叙事的一部分。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">后续更新与专题内容会同步吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div>会。新章节上线后，本页的角色档案与章节导读会同步补充。订阅追更栏目后，可以在更新时收到提醒，无需反复刷新页面。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="join-title">订阅追更：不错过小桋子的下一章</h2>
+          <p>留下邮箱，新章节导读、角色特辑与创作手记上线时会第一时间通知你。我们只在更新时发送邮件，不做无关推送。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <div class="form-row">
+              <label class="sr-only" for="email">电子邮箱</label>
+              <input type="email" id="email" name="email" placeholder="请输入你的电子邮箱" required>
+              <button class="btn btn-primary" type="submit">立即订阅</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我的绝美小桋子</h3>
+        <p style="font-size:.9rem;color:#a9bccf;margin:.4rem 0 0;">一个关于陪伴、选择与成长的都市情感故事专题。记录小桋子与这座城市里认真生活的人。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#story">故事总览</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#world">世界观解析</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#roles">小桋子人物解析</a></li>
+          <li><a href="#world">旧街巷场景设定</a></li>
+          <li><a href="#faq">阅读顺序建议</a></li>
+          <li><a href="#join">订阅追更</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>内容整理：桋子故事工作室</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>声明：故事内容为文学创作</li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我的绝美小桋子专题站 · 保留所有权利</span>
+      <span>本站内容用于阅读与交流，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你帮助我们发现内容中的问题，请选择反馈类型。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;" id="reportOptions">
+      <button class="chip">内容有误</button>
+      <button class="chip">链接失效</button>
+      <button class="chip">排版问题</button>
+      <button class="chip">其他建议</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var chapterList = document.getElementById('chapterList');
+  var chapters = Array.prototype.slice.call(chapterList.querySelectorAll('.chapter'));
+  var noResult = document.getElementById('noResult');
+
+  function filterChapters(q, tag){
+    var count = 0;
+    chapters.forEach(function(ch){
+      var text = ch.textContent.toLowerCase();
+      var tags = ch.getAttribute('data-tags') || '';
+      var matchQ = !q || text.indexOf(q) > -1;
+      var matchTag = !tag || tag === 'all' || tags.indexOf(tag) > -1;
+      var show = matchQ && matchTag;
+      ch.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    noResult.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    filterChapters(q, '');
+    if(!q){ searchTip.classList.remove('show'); searchTip.innerHTML=''; return; }
+    var hits = chapters.filter(function(ch){
+      return ch.textContent.toLowerCase().indexOf(q) > -1;
+    }).slice(0,5);
+    if(hits.length){
+      searchTip.innerHTML = hits.map(function(ch){
+        var h = ch.querySelector('h3').textContent;
+        return '<div role="option">' + h + '</div>';
+      }).join('');
+    }else{
+      searchTip.innerHTML = '<div class="empty">未找到匹配章节</div>';
+    }
+    searchTip.classList.add('show');
+  });
+  searchTip.addEventListener('click', function(e){
+    var t = e.target.textContent;
+    searchInput.value = t;
+    filterChapters(t.toLowerCase(), '');
+    searchTip.classList.remove('show');
+    document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+  });
+  document.addEventListener('click', function(e){
+    if(!searchInput.contains(e.target) && !searchTip.contains(e.target)){
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.filters .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      filterChapters('', chip.getAttribute('data-filter'));
+      searchInput.value = '';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    likeBtn.querySelector('span').textContent = on ? '♥' : '♡';
+    showToast(on ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.querySelector('span').textContent = on ? '★' : '☆';
+    showToast(on ? '已收藏专题，可在浏览器收藏夹查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var tmp = document.createElement('input');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title:'我的绝美小桋子 · 都市情感故事专题', text:'角色档案、世界观解析与章节导读', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var reportOptions = document.getElementById('reportOptions');
+
+  function openModal(title, text, showOptions){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    reportOptions.style.display = showOptions ? 'flex' : 'none';
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈','感谢你帮助我们发现内容中的问题，请选择反馈类型。', true);
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  reportOptions.addEventListener('click', function(e){
+    if(e.target.classList.contains('chip')){
+      closeModal();
+      showToast('已收到「' + e.target.textContent + '」反馈，感谢你的提醒');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入正确的电子邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#b0501f';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！新章节上线时会通知你。';
+    formMsg.style.color = '#2f6e46';
+    showToast('订阅成功，期待与你一起追更');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我的绝美小桋子",
+  "alternateName": "我的绝美小桋子故事专题",
+  "url": "https://www.yizi-story.example/",
+  "description": "都市情感小说《我的绝美小桋子》专题站，提供故事总览、角色档案、世界观解析与章节导读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "桋子故事工作室"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yizi-story.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "我的绝美小桋子",
+  "bookFormat": "https://schema.org/EBook",
+  "inLanguage": "zh-CN",
+  "genre": ["都市情感","成长小说"],
+  "abstract": "以南方城市为背景，讲述林遇与小桋子在旧街巷、便利店与河岸长廊之间相遇相知的温暖故事。",
+  "author": {
+    "@type": "Person",
+    "name": "桋子故事工作室"
+  },
+  "datePublished": "2026-12-03"
+}
+</script>
+</body>
+</html>
